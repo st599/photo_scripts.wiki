@@ -6,3 +6,6 @@ This Wiki is used to maintain details of the scripts kept within this repository
 ## Scripts
 
 * [[Camera Card Backup|CameraCardBackup]]
+* [[Astro Star Stacking|AstroStarStacking]]
+* [[Median Filter|MedianFilter]]
+
