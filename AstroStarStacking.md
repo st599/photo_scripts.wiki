@@ -17,15 +17,5 @@ This script takes 2 directories, one of star images, one of black images, and cr
 * copy star images into this directory
 * copy `astro_star_stacking.sh` into base directory
 
-'astro_star_stacking.sh
-./blackframes
-./blackframes/b1.CR2
-./blackframes/b2.CR2
-./blackframes/...
-./starframes
-./starframes/s1.CR2
-./starframes/s2.CR2
-./starframes/...`
-
 Run `astro_star_stacker.sh`
 
