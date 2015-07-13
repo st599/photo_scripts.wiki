@@ -9,4 +9,4 @@ This script copies files from a camera card (e.g. Secure Digital, Compact Flash)
 * md5sum
 
 ## Usage
-camera_card_backup.sh <camera_card_directory>
+`camera_card_backup.sh <camera_card_directory>`
