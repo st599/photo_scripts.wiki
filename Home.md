@@ -5,4 +5,4 @@ This Wiki is used to maintain details of the scripts kept within this repository
 
 ## Scripts
 
-* [CameraCardBackup]
+* [[Camera Card Backup|CameraCardBackup]]
